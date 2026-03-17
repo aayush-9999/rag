@@ -1,0 +1,43 @@
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment
+.env
+
+# Data — mounted as volume
+data/uploads/*
+data/processed/*
+data/indexes/*
+logs/*
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+tests/
+pytest_cache/
+
+# Models — too large for Docker image
+# Models download at runtime via HuggingFace
+*.bin
+*.safetensors
